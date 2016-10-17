@@ -1,3 +1,6 @@
+**NOTE: THIS HAS NOT BEEN CHECKED/UPDATED**
+***
+
 # Introduction #
 
 Installing log2timeline varies greatly based on which operating system you are installing to since it requires several Perl libraries.
