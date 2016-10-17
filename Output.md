@@ -1,3 +1,11 @@
+***
+***
+
+**NOTE: THIS PAGE HAS NOT BEEN CHECKED/UPDATED**
+
+***
+***
+
 # Output Mechanism #
 
 Each event that is parsed is represented internally as a timestamp object, which is currently implemented as a Perl hash. This timestamp object can contain multiple timestamps, since some entries in log files or other events may contain information about more than one timestamp, for instance a timestamp for a file in the NTFS filesystem contains at least eight timestamps, all of which are stored inside a single timestamp object.
