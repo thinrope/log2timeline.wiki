@@ -6,9 +6,8 @@ This makes the tool capable of easily outputting the data in any format that the
 
 To get a complete list of the currently supported outputs use "_log2timeline_ _-o_ _list_".
 
-The two most common output modules are:
-  * [l2t\_csv](l2t_csv.md) (the default output mechanism)
-  * [mactime](Bodyfile.md)
+log2timeline.pl outputs by default in [`l2t_csv` format](l2t_csv.md).
+Alternatively it can output in [`mactime bodyfile format`](http://wiki.sleuthkit.org/index.php?title=Body_file) if used with `-o mactime` option.
 
 ## Timestamp Object ##
 

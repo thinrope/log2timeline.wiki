@@ -1,13 +1,16 @@
-# Blog Entries. #
+# Links about log2timeline.pl #
 
-There are often entries on the SANS blog: see [here](https://computer-forensics.sans.org/search/results/log2timeline). (n.b. this link may be updated and therefore be broken.
+## SANS blog ##
 
+You can search the SANS blog for all [related to log2timeline](https://computer-forensics.sans.org/search/results/log2timeline) posts.
+
+Some are linked directly here:
 
   * [Blog post about log2timeline and SIFT](http://computer-forensics.sans.org/blog/2011/12/07/digital-forensic-sifting-super-timeline-analysis-and-creation).
-  * [Plugin creation.](http://computer-forensics.sans.org/blog/2011/11/30/log2timeline-plugin-creation)
-  * [A must read blog post from Rob Lee about log2timeline usage.](http://computer-forensics.sans.org/blog/2012/01/20/digital-forensic-sifting-targeted-timeline-creation-and-analysis/)
-  * [A great blog post from David Nides about hybrid approach to timeline analysis.](http://davnads.blogspot.com/2012/01/timeline-analysis-hybird-approach.html)
-  * [A great cheat sheet for log2timeline by David Nides.](http://computer-forensics.sans.org/blog/2011/12/16/digital-forensics-sifting-cheating-timelines-with-log2timeline)
+  * [Plugin creation](http://computer-forensics.sans.org/blog/2011/11/30/log2timeline-plugin-creation)
+  * [A must read blog post from Rob Lee about log2timeline usage](http://computer-forensics.sans.org/blog/2012/01/20/digital-forensic-sifting-targeted-timeline-creation-and-analysis/)
+  * [A great blog post from David Nides about hybrid approach to timeline analysis](http://davnads.blogspot.com/2012/01/timeline-analysis-hybird-approach.html)
+  * [A great cheat sheet for log2timeline by David Nides](http://computer-forensics.sans.org/blog/2011/12/16/digital-forensics-sifting-cheating-timelines-with-log2timeline)
   * [Using Tapetry to analyze log2timeline data](http://www.giac.org/paper/gcfa/2966/computer-forensic-timeline-analysis-tapestry/115456)
   * [Using Splunk to analyze log2timeline data](http://kleinco.com.au/thoughts-events/item/forensic-timeline-splunking)
   * [USB history and log2timeline](http://forensicaliente.blogspot.com/2011/04/using-log2timeline-with-usb-device.html)

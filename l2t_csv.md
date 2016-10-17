@@ -1,18 +1,18 @@
-# Format #
+# `l2t_csv` Format #
 
-By default log2timeline uses the l2t\_csv output format. It is a simple CSV (comma separated) file with 17 fields.
+By default log2timeline.pl uses the `l2t_csv` output format. It is a CSV (= Comma Separated Values) text file with exactly 17 fields.
 
-The first line of the CSV file is a header, containing the name of each field, followed by each timestamped entry. Each line in the CSV file refers to one timestamped entry, which means that each timestamp object may be expanded to several lines.
-
-The header is:
+The first line is a header, containing the filed names.
 
 ```
 date,time,timezone,MACB,source,sourcetype,type,user,host,short,desc,version,filename,inode,notes,format,extra
 ```
 
-# More Detailed Description #
+All following lines detail one timestamp attached to an entry.
+(FIXME: Explain MACB compression)
 
-A more detailed description of each of the fields and their meaning:
+
+## Field Details ##
 
   1. **date**: The date of the event, in the format of "MM/DD/YYYY" (n.b this might get changed in a future version to YYYY-MM-DD, but for now this will stay this way).
   1. **time**: time of day, expressed in a 24h format, HH:MM:SS (in future versions this may change to include ms values in the format of HH:MM:SS.ms)
@@ -31,3 +31,4 @@ A more detailed description of each of the fields and their meaning:
   1. **notes**: Some input modules insert additional information in the form of a note, which comes here. This might be some hints on analysis, indications that might be useful, etc. This field might also contain URL's that point to additional information, such as information about the meaning of events inside the EventLog, etc.
   1. **format**: name of the input module that was used to parse the file. If this is a log2timeline input module that produced the output it should be of the format Log2t::input::NAME where name is the name of the module. However other tools that produce l2t\_csv output may put their name here.
   1. **extra**: additional information parsed is joined together and put here. This 'extra' field may contain various information that further describe the event. Some input modules contain additional information about events, such as further divide the event into source IP's, etc. These fields may not fit directly into any other field in the CSV file and are thus combined into this 'extra' field.
+

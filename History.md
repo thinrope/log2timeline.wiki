@@ -1,0 +1,7 @@
+# History #
+
+Notes by the original author, Kristinn Gudjonsson <kristinn@log2timeline.net> who decided to reimplement all functionality of the original (Perl) log2timeline in Python and started a new project [Plaso](https://github.com/log2timeline/plaso):
+
+I started this project after a discussion with [Rob Lee](http://www.sans.org/instructors/rob-lee) about possible topics I could choose for my SANS Gold paper. Rob had this great idea of wanting a tool that could take timeline analysis to a new level. That is to create a single tool that could parse various artifacts found on a suspect drive and include them in the timeline, a some sort of super timelining, more background can be found [here](http://computer-forensics.sans.org/blog/2011/12/06/how-to-make-a-difference-in-the-digital-forensics-and-incident-response-community). The Gold paper, titled "Mastering the Super Timeline With log2timeline" can be downloaded from [here](http://www.sans.org/reading_room/whitepapers/logging/mastering-super-timeline-log2timeline_33438).
+
+And if the gold paper isn't enough (or too old since it discusses version 0.50 of the tool), or too much, it is always possible to refer to the man page for a description of the tool or to the wiki on this site, blog entries that can be found on the wiki, BlogEntries, for examples of usage and a better description. And as always, better documentation is on the way... (one source being this wiki).
